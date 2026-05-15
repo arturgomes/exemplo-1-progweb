@@ -1,14 +1,13 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-
 export default defineConfig({
-  plugins: [react()],
-  server: {
-    proxy: {
-      '/audio': {
-        target: process.env.AUDIO_BACKEND || 'http://localhost:8080',
-        changeOrigin: true,
-      },
+    plugins: [react()],
+    server: {
+        proxy: {
+            '/audio': {
+                target: process.env.AUDIO_BACKEND || 'http://localhost:8080',
+                changeOrigin: true,
+            },
+        },
     },
-  },
 });

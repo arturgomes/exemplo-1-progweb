@@ -4,3 +4,8 @@ dist
 *.log
 .env
 .env.local
+*.tsbuildinfo
+vite.config.d.ts
+server/**/*.mp3
+server/**/*.wav
+server/**/*.ogg
