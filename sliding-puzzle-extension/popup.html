@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sliding Puzzle</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Sliding Puzzle</h1>
+      <div id="controls">
+        <select id="size-select">
+          <option value="3">3 × 3</option>
+          <option value="4" selected>4 × 4</option>
+          <option value="5">5 × 5</option>
+        </select>
+        <select id="mode-select">
+          <option value="numbers">Numbers</option>
+          <option value="tab">Current Tab</option>
+        </select>
+        <button id="new-game-btn">New Game</button>
+      </div>
+      <div id="stats">
+        <span id="moves-display">Moves: 0</span>
+        <span id="timer-display">Time: 0:00</span>
+      </div>
+    </header>
+
+    <div id="board-wrapper">
+      <div id="board"></div>
+      <div id="win-overlay" class="hidden">
+        <div id="win-message">
+          <h2>🎉 Solved!</h2>
+          <p id="win-stats"></p>
+          <button id="play-again-btn">Play Again</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

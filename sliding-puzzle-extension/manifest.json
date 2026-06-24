@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Sliding Puzzle",
+  "version": "1.0.0",
+  "description": "Classic sliding tile puzzle to pass the time. Play with numbers or use the current tab as the image!",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Sliding Puzzle"
+  },
+  "permissions": ["activeTab"],
+  "host_permissions": ["<all_urls>"]
+}
